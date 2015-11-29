@@ -1,6 +1,6 @@
 Welcome to the typhon wiki!
 
-## How to dumping AST files?
+## How to dump AST files?
 
 The [dump.py](https://github.com/monte-language/typhon/blob/master/dump.py) utility dumps out AST files (*.mt, *.mast). It imports various bits of typhon which import from `rpython`.
 
